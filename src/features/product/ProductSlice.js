@@ -11,7 +11,7 @@ const initialState = {
 const filterProducts = (state)=>{
     return state.items.filter((products))
     const matchSearch = products.name.toLowerCase().includes(state.searchTerm.toLowerCase())
-    return matchSearch
+    return matchSearch;
 }
 // Slice
 const ProductSlice = createSlice({
