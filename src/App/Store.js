@@ -4,8 +4,8 @@ import products from "../ProductContent";
 
 export const  store  = configureStore({
     reducer: {
-        products: prodcutReducer,
-        
+        products: productReducer,
+
 
 
     }

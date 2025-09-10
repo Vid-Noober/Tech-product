@@ -3,12 +3,12 @@ import { Link } from 'react-router-dom';
 import { CircleUserRound } from "lucide-react";
 import logo from "../Image/Screenshot 2025-09-05 210750.png";
 import { ShoppingCart } from 'lucide-react';
-import { useSelector } from 'react-redux';
-import { setSearchTerm } from '../../features/product/Product';
+import { useDispatch, useSelector } from 'react-redux';
+import { setSearchTerm } from '../../features/product/ProductSlice';
 
 const NavBar = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const dispatch = useState();
+  const dispatch = useDispatch();
   const SearchTerm = useSelector((state) => state.products.searchTerm);
 
   const handleUse = () => {
